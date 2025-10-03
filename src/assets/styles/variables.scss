@@ -1,0 +1,70 @@
+// Colors
+$color-primary: #007aff;
+$color-primary-dark: #0056cc;
+$color-primary-light: #4da1ff;
+
+$color-secondary: #ff3b30;
+$color-success: #34c759;
+$color-warning: #ff9500;
+$color-danger: #ff3b30;
+
+$color-text-primary: #333333;
+$color-text-secondary: #666666;
+$color-text-muted: #999999;
+
+$color-background: #f8f9fa;
+$color-surface: #ffffff;
+$color-border: #e5e5e5;
+$color-border-light: #f0f0f0;
+
+// Typography
+$font-family-base: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+$font-size-base: 16px;
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+// Spacing
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+$spacing-xxl: 48px;
+
+// Border radius
+$border-radius-sm: 4px;
+$border-radius-base: 8px;
+$border-radius-lg: 12px;
+$border-radius-xl: 16px;
+$border-radius-full: 50%;
+
+// Shadows
+$shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
+$shadow-base: 0 2px 8px rgba(0, 0, 0, 0.1);
+$shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.15);
+$shadow-xl: 0 8px 32px rgba(0, 0, 0, 0.2);
+
+// Breakpoints
+$breakpoint-mobile: 480px;
+$breakpoint-tablet: 768px;
+$breakpoint-desktop: 1024px;
+$breakpoint-xl: 1200px;
+
+// Z-index
+$z-index-dropdown: 100;
+$z-index-modal: 200;
+$z-index-header: 300;
+$z-index-overlay: 400;
+$z-index-tooltip: 500;
+
+// Transitions
+$transition-fast: 0.15s ease;
+$transition-base: 0.2s ease;
+$transition-slow: 0.3s ease;
+
+// Grid
+$grid-columns: 12;
+$grid-gap: $spacing-lg;
+$grid-container-max-width: 1200px;

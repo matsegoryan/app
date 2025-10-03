@@ -1,0 +1,266 @@
+// Component-specific styles
+
+// Cards
+.card {
+  background: $color-surface;
+  border-radius: $border-radius-lg;
+  box-shadow: $shadow-base;
+  overflow: hidden;
+  transition: all $transition-base;
+  
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: $shadow-lg;
+  }
+  
+  &-header {
+    padding: $spacing-lg;
+    border-bottom: 1px solid $color-border-light;
+    
+    .card-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: $font-weight-semibold;
+      color: $color-text-primary;
+    }
+  }
+  
+  &-body {
+    padding: $spacing-lg;
+  }
+  
+  &-footer {
+    padding: $spacing-lg;
+    border-top: 1px solid $color-border-light;
+    background: rgba($color-border-light, 0.5);
+  }
+}
+
+// Buttons
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: $spacing-sm;
+  padding: 12px 20px;
+  font-weight: $font-weight-medium;
+  text-align: center;
+  border: none;
+  border-radius: $border-radius-base;
+  cursor: pointer;
+  transition: all $transition-base;
+  text-decoration: none;
+  
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+  
+  // Primary button
+  &-primary {
+    background: $color-primary;
+    color: white;
+    
+    &:hover:not(:disabled) {
+      background: $color-primary-dark;
+    }
+  }
+  
+  // Secondary button
+  &-secondary {
+    background: transparent;
+    color: $color-primary;
+    border: 1px solid $color-primary;
+    
+    &:hover:not(:disabled) {
+      background: $color-primary;
+      color: white;
+    }
+  }
+  
+  // Outline button
+  &-outline {
+    background: transparent;
+    color: $color-text-primary;
+    border: 1px solid $color-border;
+    
+    &:hover:not(:disabled) {
+      background: $color-border-light;
+      border-color: darken($color-border, 10%);
+    }
+  }
+  
+  // Danger button
+  &-danger {
+    background: $color-danger;
+    color: white;
+    
+    &:hover:not(:disabled) {
+      background: darken($color-danger, 10%);
+    }
+  }
+  
+  // Size variants
+  &-sm {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+  
+  &-lg {
+    padding: 16px 24px;
+    font-size: 18px;
+  }
+  
+  // Full width
+  &-block {
+    width: 100%;
+  }
+}
+
+// Form controls
+.form {
+  &-group {
+    margin-bottom: $spacing-lg;
+    
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+  
+  &-label {
+    display: block;
+    margin-bottom: $spacing-xs;
+    font-weight: $font-weight-medium;
+    color: $color-text-primary;
+    font-size: 14px;
+  }
+  
+  &-control {
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 14px;
+    border: 1px solid $color-border;
+    border-radius: $border-radius-base;
+    transition: border-color $transition-base;
+    
+    &:focus {
+      outline: none;
+      border-color: $color-primary;
+      box-shadow: 0 0 0 2px rgba($color-primary, 0.1);
+    }
+    
+    &::placeholder {
+      color: $color-text-muted;
+    }
+  }
+  
+  &-select {
+    background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23343a40' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M2 5l6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 16px;
+    padding-right: 40px;
+    appearance: none;
+  }
+}
+
+// Badge/pill component
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 8px;
+  font-size: 12px;
+  font-weight: $font-weight-medium;
+  border-radius: $border-radius-full;
+  background: $color-primary;
+  color: white;
+  min-width: 20px;
+  height: 20px;
+  
+  &-sm {
+    padding: 1px 6px;
+    font-size: 10px;
+    min-width: 16px;
+    height: 16px;
+  }
+  
+  &-secondary {
+    background: $color-text-secondary;
+  }
+  
+  &-danger {
+    background: $color-danger;
+  }
+  
+  &-success {
+    background: $color-success;
+  }
+  
+  &-warning {
+    background: $color-warning;
+  }
+}
+
+// Loading spinner
+.spinner {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 2px solid transparent;
+  border-top: 2px solid currentColor;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  
+  &-lg {
+    width: 40px;
+    height: 40px;
+    border-width: 4px;
+  }
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+// Alert component
+.alert {
+  padding: $spacing-md;
+  border-radius: $border-radius-base;
+  margin-bottom: $spacing-lg;
+  
+  &-info {
+    background: rgba($color-primary, 0.1);
+    color: $color-primary;
+    border: 1px solid rgba($color-primary, 0.2);
+  }
+  
+  &-success {
+    background: rgba($color-success, 0.1);
+    color: $color-success;
+    border: 1px solid rgba($color-success, 0.2);
+  }
+  
+  &-warning {
+    background: rgba($color-warning, 0.1);
+    color: $color-warning;
+    border: 1px solid rgba($color-warning, 0.2);
+  }
+  
+  &-danger {
+    background: rgba($color-danger, 0.1);
+    color: $color-danger;
+    border: 1px solid rgba($color-danger, 0.2);
+  }
+}
+
+// Responsive utilities
+@media (max-width: $breakpoint-tablet) {
+  .btn {
+    &-responsive {
+      width: 100%;
+      margin-bottom: $spacing-sm;
+    }
+  }
+}
